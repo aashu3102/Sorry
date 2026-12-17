@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For You, Bachee</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background Audio -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="assets/song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Minimal Floating Music Control -->
+  <button id="music-toggle" class="music-btn hidden" aria-label="Toggle music">
+    <span class="music-icon" id="music-icon">♪</span>
+    <span class="music-label" id="music-label">Playing</span>
+  </button>
+
+  <!-- Subtle Background Canvas -->
+  <main class="page-wrapper">
+    <!-- COVER SCREEN (Tap to open & play song) -->
+    <section id="cover-screen" class="screen active">
+      <div class="envelope-card" id="open-card" role="button" tabindex="0">
+        <div class="wax-seal">♥</div>
+        <p class="eyebrow">A private note</p>
+        <h1 class="cover-title">For You, Bachee</h1>
+        <p class="cover-subtitle">
+          Put your earphones in, take a breath, and tap to read something from my heart.
+        </p>
+        <span class="tap-hint">Tap to open</span>
+      </div>
+    </section>
+
+    <!-- 4-PARAGRAPH LETTER SCREEN -->
+    <section id="letter-screen" class="screen">
+      <div class="letter-shell">
+        <!-- Progress Bar & Step Dots -->
+        <header class="letter-header">
+          <div class="progress-dots" id="progress-dots">
+            <button class="dot active" data-index="0" aria-label="Go to part 1"></button>
+            <button class="dot" data-index="1" aria-label="Go to part 2"></button>
+            <button class="dot" data-index="2" aria-label="Go to part 3"></button>
+            <button class="dot" data-index="3" aria-label="Go to part 4"></button>
+          </div>
+          <span class="step-counter" id="step-counter">01 / 04</span>
+        </header>
+
+        <!-- Scrollable Card Area -->
+        <div class="cards-viewport" id="cards-viewport">
+          <!-- Paragraph 1: LOVE -->
+          <article class="note-card active" data-index="0">
+            <p class="card-tag">01</p>
+            <h2 class="card-title">Love</h2>
+            <div class="card-body">
+              <p>
+                Bachee, pata hai main tumse kitna pyaar karta hoon? Shayad jitna main tumhe bata pata hoon usse kahin zyada. Kabhi-kabhi mujhe khud samajh nahi aata ki tum meri life mein itni important kaise ho gayi ho. Tumse baat na ho toh mood ajeeb sa rehta hai, chhoti-chhoti baaton par irritation hone lagti hai, kisi kaam mein mann nahi lagta aur bas baar-baar tumhara khayal aata hai. Main tumhe genuinely bahut miss karta hoon yaar. Mujhe tumhare saath sirf 10-15 minute baat karke phone rakh dena kabhi-kabhi bahut mushkil lagta hai, kyunki mere mann mein tumhe batane ke liye poore din ki baatein hoti hain, tumhari sunne ke liye itni saari cheezein hoti hain. Main tumhari poori bakbak sunna chahta hoon, tumhara din kaisa gaya, kis baat par hasi aayi, kis baat par gussa aaya, kya khaya, kya banaya, padhai kaisi hui, tuition mein kya hua, sab kuch.
+              </p>
+              <p>
+                Lekin iska matlab ye nahi ki main tumhari thakaan nahi samajhta. Main jaanta hoon tum din bhar ghar ka kaam karti ho, khana banati ho, padhai karti ho, tuition padhati ho aur itni saari responsibilities handle karti ho. Main ye bhi dekhta hoon ki itna sab karne ke baad bhi tum din bhar humko akela feel nahi hone deti. Isi liye jab tum raat ko aati ho aur thodi der baat karke so jaati ho toh main tumhe rokta nahi, kyunki mujhe tumhara rest bhi utna hi important lagta hai jitna tumhara saath. Bas kabhi-kabhi dil karta hai ki thodi der aur tumhare paas rahun, tumhari awaaz sunta rahun.
+              </p>
+              <p>
+                Aur bachee, mujhe tum sirf emotionally hi nahi, physically bhi utni hi khoobsurat lagti ho. Tumhari brown eyes, tumhara face, tumhari smile, tumhare baal, tumhari waist, tumhari thighs, tumhara poora existence mujhe attract karta hai. I love looking at you, I love admiring you, I desire you, and I never want that attraction to fade. Main tumse sirf romance ya physical closeness ke liye attached nahi hoon. Main tumhari personality, tumhara bachpana, tumhari yapping, tumhara gussa, tumhari innocence, tumhari har chhoti-badi aadat se pyaar karta hoon. I want to marry you, I want to be your forever person, your husband, the person you come home to after a tiring day. I want to love you, desire you, respect you and choose you through every phase of life. Main tumhara hoon yaar, aur tumhare saath ek poori zindagi imagine karta hoon.
+              </p>
+            </div>
+          </article>
+
+          <!-- Paragraph 2: SORRY -->
+          <article class="note-card" data-index="1">
+            <p class="card-tag">02</p>
+            <h2 class="card-title">Sorry</h2>
+            <div class="card-body">
+              <p>
+                Kal jo kuch bhi hua, uske liye I am genuinely sorry, bachee. Maine apni feelings ko sahi tareeke se express nahi kiya aur gusse mein aisi baatein bol di jo mujhe bilkul nahi bolni chahiye thi. Jab maine kaha ki mujhe chhod do, main tumhare liye theek nahi hoon, mujhe tumhare saath nahi rehna, toh woh meri frustration aur overthinking thi, mera sach nahi. Mujhe laga ki shayad meri wajah se tumhari life difficult ho rahi hai, shayad mere rehne se tum par unnecessary pressure aa raha hai, aur main tumhari life ko affect kar raha hoon. Lekin maine ye sochne ke bajaye ki tum kya feel kar rahi hogi, apne hi thoughts mein itna kho gaya ki tumhe kitna hurt kar raha hoon, ye samajh hi nahi paaya.
+              </p>
+              <p>
+                Maine apni best friend se tumhare baare mein baat ki thi, lekin respectfully, tumhari tareef hi ki thi. Main bas apni feelings share kar raha tha, tumhari burai ya tumhe blame nahi kar raha tha. Phir bhi agar tumhe woh baat buri lagi, toh mujhe samajhna chahiye tha ki tumhe kaisa feel hua. Aur shaam ko jab tum call par kuch share nahi karna chahti thi, toh maine turant ye maan liya ki ab tum mujhse baatein chhupane lagi ho, ab tum mujhe apni cheezein batana nahi chahti. Shayad tum bas us waqt ready nahi thi, shayad tumhe thoda time chahiye tha. Tumne mujhe bataya bhi ki tum mujhe isliye jaane de rahi thi kyunki tum nahi chahti thi ki hum dono phir 2-3 ghante ladte rahein aur thoda distance lekar shaant ho jaayein. Lekin mere liye woh silence bahut difficult ho gaya. Main overthink karta raha, hurt hota raha aur phir tumhe hi woh sab bol diya jo tumhe sabse zyada hurt kar sakta tha.
+              </p>
+              <p>
+                Subah jab tum mujhse baat nahi karna chahti thi, jab tum gusse mein thi aur keh rahi thi ki kuch nahi hua, kuch bolne ka mann nahi hai, tab mujhe samajh aana chahiye tha ki tum bhi hurt ho aur tumhe bhi process karne ka time chahiye. Main baar-baar sorry bol raha tha, baar-baar pooch raha tha, lekin shayad tum us waqt kuch kehne ki condition mein hi nahi thi. I am sorry ki maine tumhe itna hurt kiya ki tumhe raat bhar pata nahi kitni baatein sochni padi hongi. I am sorry ki jis insaan ko main sabse zyada pyaar karta hoon, usi ko apne words se takleef di. Tumhe mujhe baar-baar ye prove karne ki zarurat nahi ki tum mere saath ho. Mujhe apne gusse aur overthinking ko khud bhi handle karna seekhna hai. Tumhara pyaar mere liye bahut important hai, lekin tumhari peace bhi utni hi important hai.
+              </p>
+            </div>
+          </article>
+
+          <!-- Paragraph 3: PROMISE -->
+          <article class="note-card" data-index="2">
+            <p class="card-tag">03</p>
+            <h2 class="card-title">Promise</h2>
+            <div class="card-body">
+              <p>
+                Main tumse ek promise karna chahta hoon, aur is baar sirf emotional hokar kuch kehna nahi chahta, main apne actions mein bhi dikhana chahta hoon. Main ek more understanding partner banna chahta hoon. Tumhari responsibilities, tumhari thakaan, tumhara mood, tumhari personal space aur tumhari feelings ko aur achhe se samajhna chahta hoon. Agar tumhe kabhi thoda time chahiye, toh main usse apne against nahi lunga. Lekin meri bhi ek baat samajhna, jab main gusse mein bol deta hoon ki main ja raha hoon, online nahi aaunga, baat nahi karunga, toh har baar uska matlab ye nahi hota ki main tumse door jaana chahta hoon. Kabhi-kabhi main bas chahta hoon ki tum mujhe samjho, mujhe thoda rok lo, mujhe feel kara do ki tum bhi mere paas rehna chahti ho. Main jaanta hoon tum mere thoughts read nahi kar sakti, isliye main bhi apni baat seedhe aur calmly kehna seekhunga, bina tumse expect kiye ki tum har baar khud samajh jaogi.
+              </p>
+              <p>
+                Main chahta hoon ki hum lad bhi lein toh ek doosre ke against nahi, ek doosre ke saath rehkar problem ke against ladein. Mujhe silent treatment pasand nahi hai, kyunki silence mein main bahut overthink karta hoon, lekin ab main ye bhi samjhunga ki kabhi-kabhi thoda time lena aur silent treatment dena alag cheezein hain. Agar tumhe space chahiye toh bas itna bata dena ki tumhe thoda waqt chahiye, hum baad mein baat karenge. Main tumhe woh waqt dene ki koshish karunga aur khud ko unnecessary thoughts mein nahi le jaunga. Aur jab mujhe tumhari zarurat ho, main tumse calmly kehunga ki bachee, mujhe thodi der tumhare saath rehna hai, mujhe tumhari awaaz sunni hai, instead of gusse mein jaane ki baat karne ke. Main breakup ya chhodne wali baatein arguments mein nahi launga, kyunki hum dono jaante hain ki ek doosre ko khona hum nahi chahte.
+              </p>
+              <p>
+                Tumhari koi mistake hogi toh main tumhe samjhaunga, meri hogi toh tum mujhe bata dena. Main tumhari baat sununga, apni galti accept karunga aur use repeat na karne ki genuine effort karunga. Aur ek aur promise, tum mujhse kuch bhi share kar sakti ho, chahe woh mere se related hi kyun na ho, chahe meri koi baat buri lagi ho, chahe tum mujhse disappointed ho. Main tumhari baat sunne ke liye hoon, tumhe judge karne ya tumhari feelings ke liye tumhe punish karne ke liye nahi. I want to become your safe place, not another person you have to be careful around. Main tumhara saath dena chahta hoon, tumhari problems solve karne ka pressure nahi dena chahta. Kabhi-kabhi bas tumhari baat sunna hi kaafi hoga. Main bhi ghar ka bada hoon aur jaanta hoon ki responsibilities aur expectations ke beech apne liye time nikalna kitna difficult hota hai. Tum bhi ghar ki badi ho, main tumhari responsibilities aur pressure ko samajhne ki genuinely koshish karta hoon. Bas jab tum kuch nahi batati toh mujhe lagta hai shayad main tumhare liye woh safe person nahi ban paaya jiske saamne tum bina soche sab kuch keh sako. Kabhi mood kharab hota hai toh main bhi upset ho jaata hoon, lekin main us feeling ko tum par pressure banakar nahi daalna chahta. I want us to grow together, not control each other.
+              </p>
+            </div>
+          </article>
+
+          <!-- Paragraph 4: HER -->
+          <article class="note-card" data-index="3">
+            <p class="card-tag">04</p>
+            <h2 class="card-title">Her</h2>
+            <div class="card-body">
+              <p>
+                Aur ab tumhari baat, meri bachee. Tumhe shayad andaza bhi nahi hai ki tum meri life mein kitni important ho. Main naturally bahut quiet aur guarded insaan hoon. Har kisi ke saamne apni feelings express nahi kar pata, apni problems share nahi karta, lekin tumhare saath pata nahi kaise main apna woh bachpana wapas le aata hoon. Tumhare saamne bina soche bolta hoon, tumhe pareshan karta hoon, kabhi gussa karta hoon, kabhi unnecessary yapping karta hoon, aur kabhi bas tumhare paas rehna chahta hoon. Tum meri goto person ho, chahe mera din achha gaya ho ya kharab, chahe kuch exciting hua ho ya main andar se pareshan hoon, sabse pehle tumhe batane ka mann karta hai.
+              </p>
+              <p>
+                Mujhe achha lagta hai jab tum khud se apni baatein share karti ho, jab apne din ki chhoti-chhoti details batati ho, jab apni problems, apni tension, apne dreams aur apne random thoughts mujhe batati ho. Main chahta hoon ki tum mere saath itni comfortable raho ki tumhe ye sochna hi na pade ki main kya sochunga ya main kaise react karunga. Tumhe mujhse related bhi kuch bura lage toh mujhe bata dena, main sununga. Tumhe kisi ne kuch kaha ho, tum kisi pain mein ho, stress mein ho, kisi baat se royi ho, ya bas tumhara mann kharab ho, mujhe bata sakti ho. Main shayad har problem ka solution na de paun, har baar tumhare paas physically na aa paun, lekin tumhari baat sunne aur tumhare saath khade rehne ki meri intention kabhi kam nahi hogi. Main nahi chahta ki tumhe kabhi lage ki tumhe sab kuch akele handle karna hai.
+              </p>
+              <p>
+                Aur haan, mujhe pata hai tum perfect nahi ho, main bhi nahi hoon. Tumhara gussa, tumhara bachpana, tumhari zid, tumhari innocence, tumhara care karna, tumhari woh brown eyes, tumhari smile, tumhare baal, tumhari awaaz, tumhari chhoti-chhoti aadatein, sab mujhe bahut pyaari hain. Main tumhe sirf tumhare achhe mood mein nahi chahta, main tumhare difficult days mein bhi tumhare saath rehna chahta hoon. Main tumse shaadi karna chahta hoon, tumhara husband banna chahta hoon, tumhare saath festivals celebrate karna, travel karna, ek ghar banana, tumhare saath subah uthna, raat ko din bhar ki baatein karna aur zindagi ki ordinary si cheezon ko bhi special banana chahta hoon. Main chahta hoon ki tum kabhi apni photo dekhkar yaad karo ki duniya mein ek insaan hai jo tumhare saath hai, jo tumhe genuinely pyaar karta hai, tumhari respect karta hai, tumhe desire karta hai aur tumhare saath apna future dekhta hai. Main tumhe apne paas rakhna chahta hoon, lekin tumhari khushi aur tumhari individuality ke saath. I don't want to win against you, bachee. I want to build a life with you.
+              </p>
+              <p class="closing-line">
+                Tum meri favourite person ho, meri Barbie, meri Rasmalai, meri Thakurain, meri best friend, meri love, aur woh insaan jiske saath main apni poori zindagi bitana chahta hoon. Gussa ho jaata hoon, overthink kar leta hoon, kabhi-kabhi stupid baatein bhi bol deta hoon, lekin tumse door jaana kabhi mera sachcha intention nahi raha. Main tumhara hoon, aur main chahta hoon ki hum dono ek doosre ko samajhte hue, respect karte hue, pyaar karte hue apni poori zindagi saath bitayein. I love you, bachee. More than I manage to put into words. ❤️
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Navigation Controls -->
+        <footer class="letter-footer">
+          <button id="prev-btn" class="nav-btn secondary" disabled>Back</button>
+          <button id="next-btn" class="nav-btn primary">Next</button>
+        </footer>
+      </div>
+    </section>
+
+    <!-- FINAL CLOSING SCREEN -->
+    <section id="closing-screen" class="screen">
+      <div class="envelope-card closing-card">
+        <div class="wax-seal">♥</div>
+        <p class="eyebrow">Always yours</p>
+        <h2 class="cover-title">I love you, bachee.</h2>
+        <p class="cover-subtitle">
+          Take all the time you need. Whenever you're ready to talk, I'm right here—listening.
+        </p>
+        <button id="reread-btn" class="nav-btn secondary">Read from the start</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
